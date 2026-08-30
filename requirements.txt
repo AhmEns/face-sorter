@@ -1,0 +1,18 @@
+# Face recognition engine
+deepface==0.0.93
+
+# DeepFace 0.0.93 uses tf-keras (Keras 3 compatibility shim) instead of standalone keras
+tf-keras==2.16.0
+
+# Pinned below 4.11: later OpenCV builds changed default detector behaviour used by DeepFace
+opencv-python<4.11,>=4.8.0
+
+# Progress bar for the CLI
+tqdm>=4.66.0
+
+# Desktop GUI (gui.py). Not required for CLI-only usage.
+customtkinter>=5.2.0
+
+# Core numerics (installed transitively by deepface/tensorflow, pinned for reproducibility)
+numpy>=1.23.0,<2.0.0
+pandas>=1.5.0

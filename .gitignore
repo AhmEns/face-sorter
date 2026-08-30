@@ -1,0 +1,66 @@
+# --- Photos & personal data (this tool processes private photos -- never commit them) ---
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.bmp
+*.BMP
+*.webp
+*.WEBP
+*.gif
+*.tiff
+*.tif
+*.heic
+*.heif
+
+# Default working folders
+tum_fotograflar/
+eslesen_fotograflar/
+matched_photos/
+all_photos/
+reference/
+output/
+
+# --- DeepFace / model cache ---
+*.pkl
+.deepface/
+weights/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Environment / secrets ---
+.env
+.env.*
